@@ -1,0 +1,11 @@
+# Oh My Posh initialization for Git Bash
+# Copy this content into ~/.bashrc (C:\Users\<you>\.bashrc)
+#
+# Claude Code uses Git Bash, not PowerShell — Oh My Posh must be
+# initialized here separately from your PowerShell profile.
+
+OMP_CONFIG="/c/Users/<YOUR_USERNAME>/path/to/your-theme.omp.json"
+
+if command -v oh-my-posh &>/dev/null && [[ -f "$OMP_CONFIG" ]]; then
+  eval "$(oh-my-posh init bash --config "$OMP_CONFIG")"
+fi
